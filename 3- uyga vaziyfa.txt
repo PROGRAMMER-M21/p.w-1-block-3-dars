@@ -1,0 +1,40 @@
+1. Siz foydalanuvchidan uning ismi, familiyasi, yoshini qabul qilasiz. Olingan qiymatlarni ro'yxatga saqlang.
+
+name = input("ismingizni kiriting:")   
+lastname = input("familiyangizni kiriting:")
+age = int(input("yoshingizni kiriting:"))
+
+
+royhat = ["name:muhammad  lastname:ahmadjonov age:19 "]
+print(royhat)
+
+2. Foydalanuvchidan vergul va bo'sh joy bilan ajratilgan raqamlar ketma-ketligini qabul qiluvchi dastur tuzing. Keyin har bir raqamni ro'yxat va kortejga yozing.
+
+son = "2,3,4,5,6,7"
+z = list(son)
+print(z)
+
+3. Bitta input() funksiya chaqiruvida foydalanuvchidan kirish sifatida uchta nom oladigan dastur yozing.
+	Foydalanuvchidan bo'sh joy bilan ajratilgan uchta nomni kiritishini so'rang
+Uchta alohida nom olish uchun split() funksiyasidan foydalanib kirish qatorini bo'sh joyga ajrating
+
+
+son =" hello drdre"
+
+r=son.split("     ")
+
+print(r)
+
+4. *Foydalanuvchidan harf bahosini (A+, A, A- va hokazo) qabul qiladigan va ro‘yxatingizda shunday baho borligini tekshiradigan dastur yozing [A+,..., F]. Agar mavjud bo'lsa, dastur True, aks holda False chiqishi kerak
+
+a= input("bahoni kiriting")
+
+
+
+baho = ["+A,A,+B,B,+C,C,+D,D,+F,F"]
+
+if baho == a:
+    print(True)
+elif baho != a:
+    print(False)
+
